@@ -3,7 +3,9 @@
 from __future__ import annotations
 
 import hashlib
+import io
 import json
+import math
 import os
 import re
 import threading
@@ -16,8 +18,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from .models import AgentHandoff, ContentPart, LLMRequest, Modality
 from .modality import Transcriber, route_parts
+from .models import AgentHandoff, ContentPart, LLMRequest, Modality
 from .providers import Provider, ProviderError
 from .skills import Skill
 
@@ -166,6 +168,15 @@ class Orchestrator:
     ):
         if max_calls < 1 or max_tokens < 1 or max_parallel < 1 or max_retries < 0:
             raise ValueError("Budgets must be positive and retries must be zero or greater.")
+        if max_output_tokens < 1:
+            raise ValueError("max_output_tokens must be a positive integer.")
+        for label, value in (
+            ("max_cost_usd", max_cost_usd),
+            ("input_price_per_million", input_price_per_million),
+            ("output_price_per_million", output_price_per_million),
+        ):
+            if value is not None and (not math.isfinite(value) or value < 0):
+                raise ValueError(f"{label} must be a finite, non-negative number.")
         self.provider = provider
         self.budget = Budget(
             max_calls=max_calls,
@@ -190,6 +201,8 @@ class Orchestrator:
         shared_context: dict[str, Any] | None = None,
     ) -> RunState:
         selected_roles = roles or ["founder"]
+        if len(selected_roles) != len(set(selected_roles)):
+            raise ValueError("Each specialist role may be selected only once.")
         unknown = sorted(set(selected_roles) - ROLE_PROMPTS.keys())
         if unknown:
             raise ValueError(f"Unknown roles: {', '.join(unknown)}")
@@ -369,8 +382,7 @@ def _estimate_part_tokens(part: ContentPart) -> int:
     if part.modality is Modality.PDF:
         pages = 1
         try:
-            import io
-            from pypdf import PdfReader
+            from pypdf import PdfReader  # type: ignore[import-not-found]
 
             pages = max(1, len(PdfReader(io.BytesIO(part.bytes())).pages))
         except (ImportError, ValueError, OSError):

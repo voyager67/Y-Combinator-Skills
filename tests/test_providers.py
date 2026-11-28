@@ -40,7 +40,9 @@ class ProviderTests(unittest.TestCase):
         }) as call:
             response = provider.generate(LLMRequest("system", "user", (image,), max_output_tokens=20))
         self.assertEqual(response.text, "ok")
-        self.assertEqual(call.call_args.args[1]["messages"][0]["content"][1]["type"], "image")
+        payload = call.call_args.args[1]
+        self.assertEqual(payload["messages"][0]["content"][1]["type"], "image")
+        self.assertNotIn("temperature", payload)
 
     def test_gemini_adapter_accepts_audio_pdf_and_image_inline(self) -> None:
         provider = GoogleProvider(api_key="test-key")
@@ -97,28 +99,24 @@ class ProviderTests(unittest.TestCase):
 
     def test_gemini_model_name_rejects_path_injection(self) -> None:
         provider = GoogleProvider(model="../../other-endpoint", api_key="test-key")
-        with patch.object(provider, "_post_json") as post:
-            with self.assertRaisesRegex(ProviderError, "model names"):
-                provider.generate(LLMRequest("system", "user"))
+        with patch.object(provider, "_post_json") as post, self.assertRaisesRegex(ProviderError, "model names"):
+            provider.generate(LLMRequest("system", "user"))
         post.assert_not_called()
 
     def test_non_audio_transcript_cannot_stand_in_for_media(self) -> None:
         for modality in (Modality.IMAGE, Modality.PDF):
-            with self.subTest(modality=modality):
-                with self.assertRaises(ValueError):
-                    ContentPart(modality, transcript="not media").validate()
+            with self.subTest(modality=modality), self.assertRaises(ValueError):
+                ContentPart(modality, transcript="not media").validate()
 
     def test_missing_api_key_fails_closed(self) -> None:
-        with patch.dict("os.environ", {}, clear=True):
-            with self.assertRaises(ProviderError):
-                create_provider("openai")
+        with patch.dict("os.environ", {}, clear=True), self.assertRaises(ProviderError):
+            create_provider("openai")
 
     def test_openai_transcription_validates_mime_before_http(self) -> None:
         provider = OpenAIProvider(api_key="test-key")
         part = ContentPart(Modality.AUDIO, mime_type="audio/wav\r\nX-Injected: yes", data_b64="YXVkaW8=")
-        with patch("ycskills.providers.urllib.request.urlopen") as urlopen:
-            with self.assertRaisesRegex(ProviderError, "valid MIME type"):
-                provider.transcribe(part)
+        with patch("ycskills.providers.urllib.request.urlopen") as urlopen, self.assertRaisesRegex(ProviderError, "valid MIME type"):
+            provider.transcribe(part)
         urlopen.assert_not_called()
 
     def test_openai_transcription_filename_cannot_inject_headers(self) -> None:

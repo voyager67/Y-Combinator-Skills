@@ -103,6 +103,27 @@ class OrchestratorTests(unittest.TestCase):
         self.assertEqual(state.handoffs[0].status, "complete")
         self.assertEqual(len(provider.calls), 2)
 
+    def test_invalid_budget_configuration_is_rejected_before_provider_use(self) -> None:
+        provider = MockProvider([VALID])
+        invalid_configs = (
+            {"max_output_tokens": 0},
+            {"max_cost_usd": float("nan")},
+            {"max_cost_usd": float("inf")},
+            {"input_price_per_million": -1},
+            {"output_price_per_million": float("nan")},
+        )
+        for config in invalid_configs:
+            with self.subTest(config=config), self.assertRaises(ValueError):
+                Orchestrator(provider, **config)
+        self.assertEqual(provider.calls, [])
+
+    def test_duplicate_roles_are_rejected_before_provider_use(self) -> None:
+        provider = MockProvider([VALID])
+        runner = Orchestrator(provider)
+        with self.assertRaisesRegex(ValueError, "selected only once"):
+            runner.run(self.skill, "Assess the idea.", roles=["founder", "founder"])
+        self.assertEqual(provider.calls, [])
+
     def test_budget_ceiling_blocks_call_before_provider_use(self) -> None:
         provider = MockProvider([VALID])
         runner = Orchestrator(

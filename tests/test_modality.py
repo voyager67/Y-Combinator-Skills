@@ -2,8 +2,8 @@ from __future__ import annotations
 
 import unittest
 
-from ycskills.models import ContentPart, Modality
 from ycskills.modality import route_parts
+from ycskills.models import ContentPart, Modality
 from ycskills.providers import ProviderError
 
 

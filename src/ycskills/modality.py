@@ -85,7 +85,7 @@ def route_parts(
 
 def _extract_pdf_text(part: ContentPart) -> str:
     try:
-        from pypdf import PdfReader
+        from pypdf import PdfReader  # type: ignore[import-not-found]
     except ImportError:
         raise ProviderError(
             "This provider does not accept PDFs and pypdf is not installed. Install `yc-startup-skills[pdf]` "

@@ -187,7 +187,6 @@ class AnthropicProvider(HTTPProvider):
             "system": request.system_prompt,
             "messages": [{"role": "user", "content": blocks}],
             "max_tokens": request.max_output_tokens,
-            "temperature": request.temperature,
         }
         headers = {
             "x-api-key": self.api_key or "",
