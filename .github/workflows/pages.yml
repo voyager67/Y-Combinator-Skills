@@ -33,6 +33,7 @@ jobs:
       - name: Build skill catalogue
         run: python scripts/build_site_catalog.py
       - uses: actions/configure-pages@v5
+      # Only publish the static website; never upload repository source or documentation.
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
