@@ -34,13 +34,12 @@ class ContentPart:
             return
         if self.modality is Modality.AUDIO and self.transcript and not self.data_b64:
             return
-        if not re.fullmatch(r"[A-Za-z0-9!#        if not re.fullmatch(r"[A-Za-z0-9!#$&^_.+-]+/[A-Za-z0-9!#$&^_.+-]+", self.mime_type):
-            raise ValueError("Media content requires a valid MIME type.")
-        if not self.data_b64:
-^_.+-]+/[A-Za-z0-9!#        if not re.fullmatch(r"[A-Za-z0-9!#$&^_.+-]+/[A-Za-z0-9!#$&^_.+-]+", self.mime_type):
-            raise ValueError("Media content requires a valid MIME type.")
-        if not self.data_b64:
-^_.+-]+", self.mime_type):
+        allowed_mime_chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!#$&^_.+-"
+        if (
+            self.mime_type.count("/") != 1
+            or any(char not in allowed_mime_chars and char != "/" for char in self.mime_type)
+            or not all(self.mime_type.split("/"))
+        ):
             raise ValueError("Media content requires a valid MIME type.")
         normalized_mime = self.mime_type.lower()
         if self.modality is Modality.IMAGE and not normalized_mime.startswith("image/"):
