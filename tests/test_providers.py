@@ -92,6 +92,19 @@ class ProviderTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "25 MB"):
             oversized.validate()
 
+    def test_media_mime_type_must_match_modality(self) -> None:
+        invalid_parts = (
+            ContentPart(Modality.IMAGE, mime_type="application/pdf", data_b64="AQID"),
+            ContentPart(Modality.PDF, mime_type="image/png", data_b64="AQID"),
+            ContentPart(Modality.AUDIO, mime_type="image/png", data_b64="AQID"),
+        )
+        for part in invalid_parts:
+            with self.subTest(modality=part.modality, mime_type=part.mime_type), self.assertRaises(ValueError):
+                part.validate()
+
+    def test_video_container_is_valid_audio_input_mime(self) -> None:
+        ContentPart(Modality.AUDIO, mime_type="video/mp4", data_b64="AQID").validate()
+
     def test_media_mime_type_rejects_header_injection(self) -> None:
         part = ContentPart(Modality.AUDIO, mime_type="audio/wav\r\nX-Injected: yes", data_b64="AQID")
         with self.assertRaisesRegex(ValueError, "valid MIME type"):

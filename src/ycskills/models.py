@@ -34,8 +34,23 @@ class ContentPart:
             return
         if self.modality is Modality.AUDIO and self.transcript and not self.data_b64:
             return
-        if not re.fullmatch(r"[A-Za-z0-9!#$&^_.+-]+/[A-Za-z0-9!#$&^_.+-]+", self.mime_type):
+        if not re.fullmatch(r"[A-Za-z0-9!#        if not re.fullmatch(r"[A-Za-z0-9!#$&^_.+-]+/[A-Za-z0-9!#$&^_.+-]+", self.mime_type):
             raise ValueError("Media content requires a valid MIME type.")
+        if not self.data_b64:
+^_.+-]+/[A-Za-z0-9!#        if not re.fullmatch(r"[A-Za-z0-9!#$&^_.+-]+/[A-Za-z0-9!#$&^_.+-]+", self.mime_type):
+            raise ValueError("Media content requires a valid MIME type.")
+        if not self.data_b64:
+^_.+-]+", self.mime_type):
+            raise ValueError("Media content requires a valid MIME type.")
+        normalized_mime = self.mime_type.lower()
+        if self.modality is Modality.IMAGE and not normalized_mime.startswith("image/"):
+            raise ValueError("Image content requires an image/* MIME type.")
+        if self.modality is Modality.AUDIO and not (
+            normalized_mime.startswith("audio/") or normalized_mime.startswith("video/")
+        ):
+            raise ValueError("Audio content requires an audio/* or video/* MIME type.")
+        if self.modality is Modality.PDF and normalized_mime != "application/pdf":
+            raise ValueError("PDF content requires the application/pdf MIME type.")
         if not self.data_b64:
             raise ValueError(f"{self.modality.value} content part requires base64 media data.")
         if len(self.data_b64) > 4 * ((25_000_000 + 2) // 3) + 4:
