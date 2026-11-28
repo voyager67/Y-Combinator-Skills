@@ -1,0 +1,394 @@
+[
+  {
+    "name": "market-segmentation",
+    "category": "Strategy & research",
+    "roles": [
+      "founder",
+      "partner",
+      "growth"
+    ],
+    "stage": [
+      "idea",
+      "pre-pmf"
+    ],
+    "description": "Builds an evidence-led customer segmentation and initial ideal-customer profile, including reachable beachheads and disqualifiers. Trigger phrases: \"define my ICP\", \"segment this market\", \"choose a beachhead\", \"who should we sell to\". Do NOT use for competitor teardown or outbound copy."
+  },
+  {
+    "name": "competitive-intelligence",
+    "category": "Strategy & research",
+    "roles": [
+      "founder",
+      "partner",
+      "growth",
+      "designer"
+    ],
+    "stage": [
+      "idea",
+      "any"
+    ],
+    "description": "Maps direct competitors, substitutes, status quo workflows, positioning, pricing, and buyer switching reasons. Trigger phrases: \"analyze competitors\", \"competitive landscape\", \"why do customers choose them\", \"build a battlecard\". Do NOT use for broad market segmentation or speculative valuation."
+  },
+  {
+    "name": "positioning-and-messaging",
+    "category": "Go-to-market",
+    "roles": [
+      "founder",
+      "designer",
+      "growth"
+    ],
+    "stage": [
+      "any"
+    ],
+    "description": "Turns a product’s strongest customer outcome into clear positioning, differentiated messaging, and proof-backed copy. Trigger phrases: \"position my product\", \"write our messaging\", \"what is our value proposition\", \"differentiate our startup\". Do NOT use for brand identity systems or full landing-page QA."
+  },
+  {
+    "name": "annual-planning",
+    "category": "Operations & leadership",
+    "roles": [
+      "founder",
+      "partner",
+      "finance",
+      "growth"
+    ],
+    "stage": [
+      "any"
+    ],
+    "description": "Creates a practical annual and quarterly plan that links company outcomes, constraints, owners, and measurable checkpoints. Trigger phrases: \"annual plan\", \"quarterly planning\", \"set company priorities\", \"build our OKRs\". Do NOT use for weekly task triage or financial forecasting alone."
+  },
+  {
+    "name": "product-roadmap",
+    "category": "Product & research",
+    "roles": [
+      "founder",
+      "engineer",
+      "designer",
+      "partner"
+    ],
+    "stage": [
+      "any"
+    ],
+    "description": "Builds an evidence-based product roadmap that prioritizes customer outcomes, dependencies, and learning over feature volume. Trigger phrases: \"prioritize our roadmap\", \"what should we build next\", \"product backlog review\", \"roadmap planning\". Do NOT use for MVP scoping of a brand-new idea or sprint task breakdown."
+  },
+  {
+    "name": "product-analytics",
+    "category": "Product & research",
+    "roles": [
+      "founder",
+      "engineer",
+      "growth",
+      "finance"
+    ],
+    "stage": [
+      "any"
+    ],
+    "description": "Designs a lean product measurement plan with event definitions, activation, retention cohorts, and decision-useful dashboards. Trigger phrases: \"instrument our product\", \"define analytics events\", \"build a metrics plan\", \"why are users dropping off\". Do NOT use for cash runway forecasting or market research interviews."
+  },
+  {
+    "name": "usability-testing",
+    "category": "Product & research",
+    "roles": [
+      "designer",
+      "founder",
+      "engineer"
+    ],
+    "stage": [
+      "any"
+    ],
+    "description": "Plans and synthesizes usability tests that expose task friction without leading participants. Trigger phrases: \"run usability tests\", \"test this prototype\", \"find UX friction\", \"review onboarding usability\". Do NOT use for visual brand critique or customer discovery about market demand."
+  },
+  {
+    "name": "brand-system",
+    "category": "Product & design",
+    "roles": [
+      "designer",
+      "founder",
+      "growth"
+    ],
+    "stage": [
+      "any"
+    ],
+    "description": "Creates a coherent, usable brand system covering voice, visual tokens, message consistency, and governance. Trigger phrases: \"create brand guidelines\", \"define our brand voice\", \"build a design system\", \"make our brand consistent\". Do NOT use for product positioning strategy or a one-off landing-page rewrite."
+  },
+  {
+    "name": "founder-led-sales",
+    "category": "Revenue & sales",
+    "roles": [
+      "founder",
+      "growth",
+      "partner"
+    ],
+    "stage": [
+      "pre-pmf",
+      "post-pmf"
+    ],
+    "description": "Builds a founder-led sales motion from prospect selection through discovery, follow-up, commitment, and learning. Trigger phrases: \"sell to our first customers\", \"founder-led sales\", \"prepare for customer calls\", \"close our first deals\". Do NOT use for mass outbound sequence writing or enterprise procurement plans."
+  },
+  {
+    "name": "b2b-outbound",
+    "category": "Revenue & sales",
+    "roles": [
+      "growth",
+      "founder"
+    ],
+    "stage": [
+      "pre-pmf",
+      "post-pmf"
+    ],
+    "description": "Designs targeted, respectful B2B outbound with account selection, relevance, short messaging, and measurable learning. Trigger phrases: \"write outbound emails\", \"build a prospecting sequence\", \"cold outreach\", \"create an outbound campaign\". Do NOT use for inbound customer support or broad brand content."
+  },
+  {
+    "name": "enterprise-sales",
+    "category": "Revenue & sales",
+    "roles": [
+      "founder",
+      "growth",
+      "partner",
+      "engineer"
+    ],
+    "stage": [
+      "post-pmf",
+      "scale"
+    ],
+    "description": "Maps complex B2B buying committees, enterprise pilots, security review, procurement, and contract progression. Trigger phrases: \"sell to enterprise\", \"enterprise sales process\", \"procurement checklist\", \"design a paid pilot\". Do NOT use for self-serve SaaS sales or legal contract interpretation."
+  },
+  {
+    "name": "customer-onboarding",
+    "category": "Customer & support",
+    "roles": [
+      "designer",
+      "growth",
+      "founder",
+      "engineer"
+    ],
+    "stage": [
+      "post-pmf",
+      "scale"
+    ],
+    "description": "Designs customer onboarding that reaches first value quickly and exposes adoption blockers. Trigger phrases: \"improve onboarding\", \"activation flow\", \"first value\", \"new customer setup\". Do NOT use for general usability testing or market segmentation."
+  },
+  {
+    "name": "customer-success",
+    "category": "Customer & support",
+    "roles": [
+      "founder",
+      "growth",
+      "partner"
+    ],
+    "stage": [
+      "post-pmf",
+      "scale"
+    ],
+    "description": "Builds a customer-success operating model for adoption, renewals, expansion, and churn prevention. Trigger phrases: \"reduce churn\", \"customer success plan\", \"renewal risk\", \"customer health score\". Do NOT use for pre-launch user interviews or transactional support ticket handling."
+  },
+  {
+    "name": "partnerships",
+    "category": "Go-to-market",
+    "roles": [
+      "founder",
+      "growth",
+      "partner"
+    ],
+    "stage": [
+      "any"
+    ],
+    "description": "Evaluates and structures partnerships around distribution, product access, or customer value with explicit economics and exit conditions. Trigger phrases: \"partnership strategy\", \"channel partnership\", \"strategic partnership\", \"evaluate a partner deal\". Do NOT use for ordinary outbound or investor sourcing."
+  },
+  {
+    "name": "content-marketing",
+    "category": "Go-to-market",
+    "roles": [
+      "founder",
+      "growth",
+      "designer"
+    ],
+    "stage": [
+      "any"
+    ],
+    "description": "Builds a content strategy grounded in customer questions, proof, distribution, and measurable business outcomes. Trigger phrases: \"content marketing plan\", \"write founder-led content\", \"build an editorial calendar\", \"create SEO content strategy\". Do NOT use for paid-ad buying or brand voice systems."
+  },
+  {
+    "name": "budget-scenarios",
+    "category": "Finance & analytics",
+    "roles": [
+      "founder",
+      "finance",
+      "partner"
+    ],
+    "stage": [
+      "any"
+    ],
+    "description": "Builds a cash-aware operating budget with base, downside, and upside scenarios and explicit assumptions. Trigger phrases: \"startup budget\", \"scenario planning\", \"forecast expenses\", \"how much can we spend\". Do NOT use for legal or tax advice or historical bookkeeping reconciliation."
+  },
+  {
+    "name": "cap-table-readiness",
+    "category": "Finance & fundraising",
+    "roles": [
+      "founder",
+      "finance",
+      "partner"
+    ],
+    "stage": [
+      "fundraise",
+      "scale"
+    ],
+    "description": "Organizes cap-table questions, equity records, dilution scenarios, and diligence readiness without giving legal or tax advice. Trigger phrases: \"cap table review\", \"equity dilution\", \"option pool planning\", \"fundraising ownership\". Do NOT use for drafting securities documents or jurisdiction-specific legal conclusions."
+  },
+  {
+    "name": "board-meeting-prep",
+    "category": "Finance & leadership",
+    "roles": [
+      "founder",
+      "partner",
+      "finance"
+    ],
+    "stage": [
+      "fundraise",
+      "scale"
+    ],
+    "description": "Prepares concise, decision-oriented board and advisor meetings with transparent metrics, choices, risks, and follow-through. Trigger phrases: \"board meeting prep\", \"board deck\", \"prepare a board update\", \"board decisions\". Do NOT use for a public pitch deck or routine investor newsletter."
+  },
+  {
+    "name": "investor-pipeline",
+    "category": "Finance & fundraising",
+    "roles": [
+      "founder",
+      "partner",
+      "finance"
+    ],
+    "stage": [
+      "fundraise"
+    ],
+    "description": "Organizes investor targeting, relationship status, meeting follow-up, and a disciplined fundraising process. Trigger phrases: \"investor pipeline\", \"raise from investors\", \"fundraising CRM\", \"track investor meetings\". Do NOT use for investor updates after a round or legal term negotiation."
+  },
+  {
+    "name": "company-operating-system",
+    "category": "Operations & leadership",
+    "roles": [
+      "founder",
+      "partner",
+      "finance",
+      "growth"
+    ],
+    "stage": [
+      "any"
+    ],
+    "description": "Designs a lightweight company operating cadence that connects strategy, metrics, decisions, and accountability. Trigger phrases: \"company operating system\", \"operating cadence\", \"weekly leadership meeting\", \"run the company\". Do NOT use for a one-off founder weekly review or annual budget alone."
+  },
+  {
+    "name": "process-sop-design",
+    "category": "Operations & leadership",
+    "roles": [
+      "founder",
+      "partner",
+      "engineer"
+    ],
+    "stage": [
+      "any"
+    ],
+    "description": "Turns repeated operational work into clear standard operating procedures with owners, controls, and exception paths. Trigger phrases: \"write an SOP\", \"document this process\", \"standard operating procedure\", \"operational workflow\". Do NOT use for product roadmap prioritization or employee performance reviews."
+  },
+  {
+    "name": "team-onboarding",
+    "category": "People & culture",
+    "roles": [
+      "founder",
+      "partner"
+    ],
+    "stage": [
+      "any"
+    ],
+    "description": "Creates a role-specific onboarding journey that gets a new teammate productive while clarifying context, relationships, and expectations. Trigger phrases: \"employee onboarding\", \"new hire plan\", \"first 30 days\", \"onboard a teammate\". Do NOT use for candidate sourcing or termination planning."
+  },
+  {
+    "name": "performance-and-feedback",
+    "category": "People & culture",
+    "roles": [
+      "founder",
+      "partner"
+    ],
+    "stage": [
+      "any"
+    ],
+    "description": "Structures fair, specific performance conversations and continuous feedback around role outcomes and observable behavior. Trigger phrases: \"performance review\", \"give employee feedback\", \"performance improvement plan\", \"manager 1:1\". Do NOT use for candidate interviews or compensation benchmarking."
+  },
+  {
+    "name": "risk-register",
+    "category": "Operations & leadership",
+    "roles": [
+      "founder",
+      "partner",
+      "engineer",
+      "finance"
+    ],
+    "stage": [
+      "any"
+    ],
+    "description": "Creates a practical business risk register with likelihood, impact, owner, mitigations, triggers, and review cadence. Trigger phrases: \"risk register\", \"business risks\", \"what could go wrong\", \"risk assessment\". Do NOT use for a technical security penetration test or incident response execution."
+  },
+  {
+    "name": "security-review",
+    "category": "Trust & risk",
+    "roles": [
+      "engineer",
+      "founder",
+      "partner"
+    ],
+    "stage": [
+      "any"
+    ],
+    "description": "Performs a practical security design review of assets, trust boundaries, threats, controls, and evidence gaps. Trigger phrases: \"security review\", \"threat model\", \"secure our product\", \"security readiness\". Do NOT use for a penetration test or certification attestation."
+  },
+  {
+    "name": "privacy-data-governance",
+    "category": "Trust & risk",
+    "roles": [
+      "founder",
+      "engineer",
+      "partner"
+    ],
+    "stage": [
+      "any"
+    ],
+    "description": "Maps personal-data collection, purpose, access, retention, sharing, and deletion needs into a practical privacy governance plan. Trigger phrases: \"privacy review\", \"data governance\", \"personal data inventory\", \"retention policy\". Do NOT use for legal conclusions or a formal regulatory audit."
+  },
+  {
+    "name": "incident-response",
+    "category": "Trust & risk",
+    "roles": [
+      "engineer",
+      "founder",
+      "partner"
+    ],
+    "stage": [
+      "any"
+    ],
+    "description": "Coordinates a calm, evidence-preserving response to security, reliability, privacy, or customer-impact incidents. Trigger phrases: \"incident response\", \"we have an outage\", \"data breach response\", \"production incident\". Do NOT use for routine bug triage or legal notification decisions."
+  },
+  {
+    "name": "customer-support-operations",
+    "category": "Customer & support",
+    "roles": [
+      "founder",
+      "growth",
+      "engineer"
+    ],
+    "stage": [
+      "any"
+    ],
+    "description": "Designs a support operation with intake, triage, escalation, service levels, knowledge reuse, and product feedback loops. Trigger phrases: \"support operations\", \"ticket triage\", \"support playbook\", \"reduce support backlog\". Do NOT use for long-term customer success planning or product analytics instrumentation."
+  },
+  {
+    "name": "vendor-and-procurement",
+    "category": "Operations & leadership",
+    "roles": [
+      "founder",
+      "finance",
+      "engineer",
+      "partner"
+    ],
+    "stage": [
+      "any"
+    ],
+    "description": "Evaluates vendors and procurement decisions using business fit, total cost, security, operational risk, and exit options. Trigger phrases: \"evaluate a vendor\", \"procurement checklist\", \"choose software suppliers\", \"vendor due diligence\". Do NOT use for employee hiring or contract legal interpretation."
+  }
+]

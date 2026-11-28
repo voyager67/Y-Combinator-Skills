@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="910" viewBox="0 0 1440 910" role="img" aria-labelledby="title desc">
+  <title id="title">Y Combinator Skills system architecture</title>
+  <desc id="desc">A local-first founder workflow enters a library of forty-six skills, passes through a modality router and bounded orchestrator, is reviewed by six specialist roles, and is synthesized into a decision brief. Four model providers and fifteen host installation profiles connect at the edges.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071a12"/><stop offset="1" stop-color="#102b20"/></linearGradient>
+    <linearGradient id="lime" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d0ff8b"/><stop offset="1" stop-color="#8fda4b"/></linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#d6f2d0" stroke-opacity=".055" stroke-width="1"/></pattern>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#a9e86a"/></marker>
+    <style>
+      .eyebrow{font:700 14px Inter,Arial,sans-serif;letter-spacing:2.2px;fill:#b9e87d}
+      .heading{font:700 30px Inter,Arial,sans-serif;fill:#f4f4e8}
+      .sub{font:400 16px Inter,Arial,sans-serif;fill:#b8c8b8}
+      .node{fill:#153528;stroke:#456b51;stroke-width:1.5}
+      .node2{fill:#1a4030;stroke:#83b65a;stroke-width:1.5}
+      .nodeTitle{font:700 18px Inter,Arial,sans-serif;fill:#f4f4e8}
+      .nodeCopy{font:400 13px Inter,Arial,sans-serif;fill:#b9cbb7}
+      .tiny{font:700 12px Inter,Arial,sans-serif;fill:#d5e5c9;letter-spacing:1px}
+      .line{fill:none;stroke:#a9e86a;stroke-width:2.3;marker-end:url(#arrow);opacity:.9}
+      .softline{fill:none;stroke:#6d9a68;stroke-width:1.5;stroke-dasharray:5 7;opacity:.8}
+      .pill{fill:#203e2e;stroke:#4e7854;stroke-width:1}
+      .pillText{font:600 14px Inter,Arial,sans-serif;fill:#d9e8d0}
+    </style>
+  </defs>
+  <rect width="1440" height="910" rx="28" fill="url(#bg)"/>
+  <rect width="1440" height="910" rx="28" fill="url(#grid)"/>
+  <circle cx="1180" cy="140" r="280" fill="#93d957" opacity=".045"/>
+  <circle cx="210" cy="810" r="260" fill="#b6f47a" opacity=".035"/>
+
+  <text x="76" y="72" class="eyebrow">SYSTEM MAP / LOCAL-FIRST BY DESIGN</text>
+  <text x="76" y="118" class="heading">One founder question. A coordinated team. One accountable synthesis.</text>
+  <text x="76" y="151" class="sub">Canonical skills stay portable; the orchestrator handles routing, specialist reviews, budgets and structured handoffs.</text>
+
+  <!-- Main input and skill path -->
+  <rect x="76" y="214" width="220" height="128" rx="18" class="node"/>
+  <text x="100" y="249" class="eyebrow">01 / INPUT</text>
+  <text x="100" y="282" class="nodeTitle">Founder task</text>
+  <text x="100" y="309" class="nodeCopy">Problem, goal and context</text>
+  <text x="100" y="329" class="nodeCopy">Text · Image · Audio · PDF</text>
+
+  <path d="M296 278H348" class="line"/>
+  <rect x="354" y="214" width="240" height="128" rx="18" class="node"/>
+  <text x="378" y="249" class="eyebrow">02 / CANONICAL LIBRARY</text>
+  <text x="378" y="282" class="nodeTitle">46 founder workflows</text>
+  <text x="378" y="309" class="nodeCopy">Portable SKILL.md files</text>
+  <text x="378" y="329" class="nodeCopy">Triggers · Inputs · Steps · Outputs</text>
+
+  <path d="M594 278H646" class="line"/>
+  <rect x="652" y="214" width="240" height="128" rx="18" class="node"/>
+  <text x="676" y="249" class="eyebrow">03 / ROUTING</text>
+  <text x="676" y="282" class="nodeTitle">Modality router</text>
+  <text x="676" y="309" class="nodeCopy">Checks provider capabilities</text>
+  <text x="676" y="329" class="nodeCopy">Explicit fallbacks · No silent drops</text>
+
+  <path d="M892 278H944" class="line"/>
+  <rect x="950" y="214" width="414" height="128" rx="18" class="node2"/>
+  <text x="976" y="249" class="eyebrow">04 / ORCHESTRATION</text>
+  <text x="976" y="282" class="nodeTitle">Bounded multi-agent runtime</text>
+  <text x="976" y="309" class="nodeCopy">Parallel specialist reviews · Validated JSON handoffs</text>
+  <text x="976" y="329" class="nodeCopy">Call / token / retry limits · Run-scoped state · Redacted traces</text>
+
+  <!-- Role grid -->
+  <path d="M1157 342V396H720V430" class="softline"/>
+  <text x="76" y="414" class="eyebrow">05 / SIX SPECIALIST LENSES</text>
+  <text x="76" y="447" class="sub">Each role examines the same task from a different operating responsibility.</text>
+
+  <g>
+    <rect x="76" y="485" width="190" height="102" rx="15" class="node"/><text x="98" y="520" class="nodeTitle">Founder</text><text x="98" y="548" class="nodeCopy">Focus · Trade-offs · Action</text>
+    <rect x="286" y="485" width="190" height="102" rx="15" class="node"/><text x="308" y="520" class="nodeTitle">Partner</text><text x="308" y="548" class="nodeCopy">Challenge · Evidence · Risk</text>
+    <rect x="496" y="485" width="190" height="102" rx="15" class="node"/><text x="518" y="520" class="nodeTitle">Engineer</text><text x="518" y="548" class="nodeCopy">Build · Feasibility · Reliability</text>
+    <rect x="706" y="485" width="190" height="102" rx="15" class="node"/><text x="728" y="520" class="nodeTitle">Designer</text><text x="728" y="548" class="nodeCopy">Clarity · Access · Friction</text>
+    <rect x="916" y="485" width="190" height="102" rx="15" class="node"/><text x="938" y="520" class="nodeTitle">Growth</text><text x="938" y="548" class="nodeCopy">Acquire · Activate · Retain</text>
+    <rect x="1126" y="485" width="238" height="102" rx="15" class="node"/><text x="1148" y="520" class="nodeTitle">Finance</text><text x="1148" y="548" class="nodeCopy">Cash · Runway · Unit economics</text>
+  </g>
+  <path d="M171 587V625H720M381 587V625M591 587V625M801 587V625M1011 587V625M1245 587V625H720V662" class="softline"/>
+  <rect x="520" y="662" width="400" height="92" rx="18" class="node2"/>
+  <text x="548" y="697" class="eyebrow">06 / SYNTHESIS</text>
+  <text x="548" y="729" class="nodeTitle">Founder-owned decision brief</text>
+  <path d="M920 708H982" class="line"/>
+  <rect x="990" y="662" width="374" height="92" rx="18" class="node"/>
+  <text x="1018" y="697" class="eyebrow">OUTPUT</text>
+  <text x="1018" y="729" class="nodeTitle">Decisions · Risks · Next actions</text>
+
+  <!-- External model and host layers -->
+  <text x="76" y="816" class="eyebrow">MODEL CHOICE</text>
+  <rect x="76" y="836" width="140" height="42" rx="21" class="pill"/><text x="146" y="863" text-anchor="middle" class="pillText">OpenAI</text>
+  <rect x="230" y="836" width="150" height="42" rx="21" class="pill"/><text x="305" y="863" text-anchor="middle" class="pillText">Anthropic</text>
+  <rect x="394" y="836" width="140" height="42" rx="21" class="pill"/><text x="464" y="863" text-anchor="middle" class="pillText">Gemini</text>
+  <rect x="548" y="836" width="140" height="42" rx="21" class="pill"/><text x="618" y="863" text-anchor="middle" class="pillText">Ollama</text>
+  <text x="772" y="816" class="eyebrow">HOST INSTALLERS</text>
+  <text x="772" y="856" class="pillText">Claude Code · Codex · Cursor · OpenCode · Gemini CLI · Copilot</text>
+  <text x="772" y="878" class="nodeCopy">+ Windsurf · Cline · Roo · Goose · Kiro · Antigravity · Continue · Trae · Generic</text>
+</svg>

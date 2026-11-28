@@ -1,0 +1,102 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yc-startup-skills"
+version = "0.1.0"
+description = "A model-agnostic startup team: reusable founder skills and a multimodal multi-agent orchestrator."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Y Combinator Skills contributors" }]
+keywords = ["agent-skills", "startups", "founders", "multi-agent", "orchestration"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Topic :: Software Development :: Libraries :: Application Frameworks",
+]
+dependencies = []
+
+[project.optional-dependencies]
+pdf = ["pypdf>=5.0"]
+dev = ["ruff>=0.6", "mypy>=1.11", "pytest>=8.0"]
+
+[project.scripts]
+ycskills = "ycskills.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.data-files]
+"share/yc-startup-skills" = ["README.md", "NOTICE", "ARCHITECTURE.md", "RESEARCH.md"]
+"share/yc-startup-skills/evals" = ["evals/scenarios.jsonl"]
+"share/yc-startup-skills/skills/annual-planning" = ["skills/annual-planning/SKILL.md"]
+"share/yc-startup-skills/skills/b2b-outbound" = ["skills/b2b-outbound/SKILL.md"]
+"share/yc-startup-skills/skills/board-meeting-prep" = ["skills/board-meeting-prep/SKILL.md"]
+"share/yc-startup-skills/skills/brand-system" = ["skills/brand-system/SKILL.md"]
+"share/yc-startup-skills/skills/budget-scenarios" = ["skills/budget-scenarios/SKILL.md"]
+"share/yc-startup-skills/skills/business-model-and-pricing" = ["skills/business-model-and-pricing/SKILL.md"]
+"share/yc-startup-skills/skills/cap-table-readiness" = ["skills/cap-table-readiness/SKILL.md"]
+"share/yc-startup-skills/skills/cofounder-fit" = ["skills/cofounder-fit/SKILL.md"]
+"share/yc-startup-skills/skills/company-operating-system" = ["skills/company-operating-system/SKILL.md"]
+"share/yc-startup-skills/skills/competitive-intelligence" = ["skills/competitive-intelligence/SKILL.md"]
+"share/yc-startup-skills/skills/content-marketing" = ["skills/content-marketing/SKILL.md"]
+"share/yc-startup-skills/skills/customer-discovery" = ["skills/customer-discovery/SKILL.md"]
+"share/yc-startup-skills/skills/customer-onboarding" = ["skills/customer-onboarding/SKILL.md"]
+"share/yc-startup-skills/skills/customer-success" = ["skills/customer-success/SKILL.md"]
+"share/yc-startup-skills/skills/customer-support-operations" = ["skills/customer-support-operations/SKILL.md"]
+"share/yc-startup-skills/skills/demo-day" = ["skills/demo-day/SKILL.md"]
+"share/yc-startup-skills/skills/enterprise-sales" = ["skills/enterprise-sales/SKILL.md"]
+"share/yc-startup-skills/skills/founder-led-sales" = ["skills/founder-led-sales/SKILL.md"]
+"share/yc-startup-skills/skills/fundraising" = ["skills/fundraising/SKILL.md"]
+"share/yc-startup-skills/skills/growth-experiments" = ["skills/growth-experiments/SKILL.md"]
+"share/yc-startup-skills/skills/hiring" = ["skills/hiring/SKILL.md"]
+"share/yc-startup-skills/skills/idea-teardown" = ["skills/idea-teardown/SKILL.md"]
+"share/yc-startup-skills/skills/incident-response" = ["skills/incident-response/SKILL.md"]
+"share/yc-startup-skills/skills/investor-pipeline" = ["skills/investor-pipeline/SKILL.md"]
+"share/yc-startup-skills/skills/investor-update" = ["skills/investor-update/SKILL.md"]
+"share/yc-startup-skills/skills/launch-planning" = ["skills/launch-planning/SKILL.md"]
+"share/yc-startup-skills/skills/market-segmentation" = ["skills/market-segmentation/SKILL.md"]
+"share/yc-startup-skills/skills/metrics-default-alive" = ["skills/metrics-default-alive/SKILL.md"]
+"share/yc-startup-skills/skills/mvp-scoping" = ["skills/mvp-scoping/SKILL.md"]
+"share/yc-startup-skills/skills/office-hours" = ["skills/office-hours/SKILL.md"]
+"share/yc-startup-skills/skills/partnerships" = ["skills/partnerships/SKILL.md"]
+"share/yc-startup-skills/skills/performance-and-feedback" = ["skills/performance-and-feedback/SKILL.md"]
+"share/yc-startup-skills/skills/pitch-deck" = ["skills/pitch-deck/SKILL.md"]
+"share/yc-startup-skills/skills/positioning-and-messaging" = ["skills/positioning-and-messaging/SKILL.md"]
+"share/yc-startup-skills/skills/privacy-data-governance" = ["skills/privacy-data-governance/SKILL.md"]
+"share/yc-startup-skills/skills/process-sop-design" = ["skills/process-sop-design/SKILL.md"]
+"share/yc-startup-skills/skills/product-analytics" = ["skills/product-analytics/SKILL.md"]
+"share/yc-startup-skills/skills/product-market-fit" = ["skills/product-market-fit/SKILL.md"]
+"share/yc-startup-skills/skills/product-roadmap" = ["skills/product-roadmap/SKILL.md"]
+"share/yc-startup-skills/skills/risk-register" = ["skills/risk-register/SKILL.md"]
+"share/yc-startup-skills/skills/security-review" = ["skills/security-review/SKILL.md"]
+"share/yc-startup-skills/skills/team-onboarding" = ["skills/team-onboarding/SKILL.md"]
+"share/yc-startup-skills/skills/usability-testing" = ["skills/usability-testing/SKILL.md"]
+"share/yc-startup-skills/skills/vendor-and-procurement" = ["skills/vendor-and-procurement/SKILL.md"]
+"share/yc-startup-skills/skills/weekly-founder-review" = ["skills/weekly-founder-review/SKILL.md"]
+"share/yc-startup-skills/skills/yc-application" = ["skills/yc-application/SKILL.md"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+warn_unused_ignores = true
+mypy_path = "src"

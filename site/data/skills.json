@@ -1,0 +1,1257 @@
+{
+  "project": "Y Combinator Skills",
+  "generated_from": "skills/*/SKILL.md",
+  "count": 46,
+  "skills": [
+    {
+      "name": "annual-planning",
+      "description": "Creates a practical annual and quarterly plan that links company outcomes, constraints, owners, and measurable checkpoints. Trigger phrases: \\\"annual plan\\\", \\\"quarterly planning\\\", \\\"set company priorities\\\", \\\"build our OKRs\\\". Do NOT use for weekly task triage or financial forecasting alone.",
+      "category": "Operations & leadership",
+      "roles": [
+        "founder",
+        "partner",
+        "finance",
+        "growth"
+      ],
+      "stage": [
+        "any"
+      ],
+      "inputs": "Company stage, strategy, baseline metrics, capacity, budget, and known risks.",
+      "outputs": "Annual narrative, quarterly priorities, measurable outcomes, resource assumptions, and review cadence.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "b2b-outbound",
+      "description": "Designs targeted, respectful B2B outbound with account selection, relevance, short messaging, and measurable learning. Trigger phrases: \\\"write outbound emails\\\", \\\"build a prospecting sequence\\\", \\\"cold outreach\\\", \\\"create an outbound campaign\\\". Do NOT use for inbound customer support or broad brand content.",
+      "category": "Revenue & sales",
+      "roles": [
+        "growth",
+        "founder"
+      ],
+      "stage": [
+        "pre-pmf",
+        "post-pmf"
+      ],
+      "inputs": "ICP, prospect source, relevant trigger, offer, legal/consent constraints, and channel limits.",
+      "outputs": "Account filters, personalized message sequence, stop rules, measurement plan, and reply handling.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "board-meeting-prep",
+      "description": "Prepares concise, decision-oriented board and advisor meetings with transparent metrics, choices, risks, and follow-through. Trigger phrases: \\\"board meeting prep\\\", \\\"board deck\\\", \\\"prepare a board update\\\", \\\"board decisions\\\". Do NOT use for a public pitch deck or routine investor newsletter.",
+      "category": "Finance & leadership",
+      "roles": [
+        "founder",
+        "partner",
+        "finance"
+      ],
+      "stage": [
+        "fundraise",
+        "scale"
+      ],
+      "inputs": "Prior minutes, board composition, company metrics, financials, decisions needed, and sensitive topics.",
+      "outputs": "Board agenda, pre-read outline, decision memos, risk section, and action register.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "brand-system",
+      "description": "Creates a coherent, usable brand system covering voice, visual tokens, message consistency, and governance. Trigger phrases: \\\"create brand guidelines\\\", \\\"define our brand voice\\\", \\\"build a design system\\\", \\\"make our brand consistent\\\". Do NOT use for product positioning strategy or a one-off landing-page rewrite.",
+      "category": "Product & design",
+      "roles": [
+        "designer",
+        "founder",
+        "growth"
+      ],
+      "stage": [
+        "any"
+      ],
+      "inputs": "Audience, positioning, product surfaces, existing assets, and accessibility requirements.",
+      "outputs": "Brand principles, tone matrix, visual tokens, component guidance, examples, and maintenance rules.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "budget-scenarios",
+      "description": "Builds a cash-aware operating budget with base, downside, and upside scenarios and explicit assumptions. Trigger phrases: \\\"startup budget\\\", \\\"scenario planning\\\", \\\"forecast expenses\\\", \\\"how much can we spend\\\". Do NOT use for legal or tax advice or historical bookkeeping reconciliation.",
+      "category": "Finance & analytics",
+      "roles": [
+        "founder",
+        "finance",
+        "partner"
+      ],
+      "stage": [
+        "any"
+      ],
+      "inputs": "Cash balance, revenue history, commitments, hiring plan, expense categories, and planning horizon.",
+      "outputs": "Assumptions ledger, monthly cash forecast, scenario table, variance thresholds, and owner actions.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "business-model-and-pricing",
+      "description": "Explores who pays, what value is priced, how money is collected, and whether unit economics support a sustainable business. Trigger phrases: \\\"startup pricing\\\", \\\"business model canvas\\\", \\\"how should we charge\\\", \\\"SaaS pricing strategy\\\". Do NOT use for tax/legal advice or invented willingness-to-pay evidence.",
+      "category": "Finance & revenue",
+      "roles": [
+        "founder",
+        "growth",
+        "finance"
+      ],
+      "stage": [
+        "any"
+      ],
+      "inputs": "Customer segment, value delivered, alternatives, cost to serve, current spend, buying process, and pricing experiments.",
+      "outputs": "Business model options, value metric, pricing hypotheses, unit-economics inputs, and a validation plan.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "buyer / user / budget owner",
+        "value metric and measurable outcome",
+        "alternatives and current spend",
+        "business model options",
+        "pricing hypotheses",
+        "cost-to-serve and unit economics",
+        "validation offer",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "cap-table-readiness",
+      "description": "Organizes cap-table questions, equity records, dilution scenarios, and diligence readiness without giving legal or tax advice. Trigger phrases: \\\"cap table review\\\", \\\"equity dilution\\\", \\\"option pool planning\\\", \\\"fundraising ownership\\\". Do NOT use for drafting securities documents or jurisdiction-specific legal conclusions.",
+      "category": "Finance & fundraising",
+      "roles": [
+        "founder",
+        "finance",
+        "partner"
+      ],
+      "stage": [
+        "fundraise",
+        "scale"
+      ],
+      "inputs": "Current share and option records, financing instruments, grants, proposed raise, and jurisdiction context.",
+      "outputs": "Cap-table data checklist, dilution scenarios, discrepancy log, and counsel questions.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "cofounder-fit",
+      "description": "Structures co-founder conversations and working trials around mission, complementary skills, conflict, ownership, pace, and long-term expectations. Trigger phrases: \\\"find a cofounder\\\", \\\"cofounder compatibility\\\", \\\"split founder responsibilities\\\", \\\"cofounder trial project\\\". Do NOT use as legal advice or a substitute for professional cap-table counsel.",
+      "category": "People & culture",
+      "roles": [
+        "founder",
+        "partner"
+      ],
+      "stage": [
+        "idea"
+      ],
+      "inputs": "Founder profiles, mission, working history, availability, expectations, and any unresolved disagreements.",
+      "outputs": "Fit matrix, working-trial plan, decision-rights topics, unresolved risks, and professional-advice checklist.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "why a co-founder is needed",
+        "fit matrix",
+        "working trial",
+        "role and decision-rights topics",
+        "equity / vesting / ip questions for counsel",
+        "decision and unresolved risks",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "company-operating-system",
+      "description": "Designs a lightweight company operating cadence that connects strategy, metrics, decisions, and accountability. Trigger phrases: \\\"company operating system\\\", \\\"operating cadence\\\", \\\"weekly leadership meeting\\\", \\\"run the company\\\". Do NOT use for a one-off founder weekly review or annual budget alone.",
+      "category": "Operations & leadership",
+      "roles": [
+        "founder",
+        "partner",
+        "finance",
+        "growth"
+      ],
+      "stage": [
+        "any"
+      ],
+      "inputs": "Company stage, team structure, key metrics, recurring decisions, and current meeting load.",
+      "outputs": "Cadence map, meeting charters, scorecard, decision log, and accountability rules.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "competitive-intelligence",
+      "description": "Maps direct competitors, substitutes, status quo workflows, positioning, pricing, and buyer switching reasons. Trigger phrases: \\\"analyze competitors\\\", \\\"competitive landscape\\\", \\\"why do customers choose them\\\", \\\"build a battlecard\\\". Do NOT use for broad market segmentation or speculative valuation.",
+      "category": "Strategy & research",
+      "roles": [
+        "founder",
+        "partner",
+        "growth",
+        "designer"
+      ],
+      "stage": [
+        "idea",
+        "any"
+      ],
+      "inputs": "Company description, customer segment, competitor names or category, sources, and known win/loss evidence.",
+      "outputs": "Competitor map, source-backed comparison, switching analysis, battlecards, and open questions.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "content-marketing",
+      "description": "Builds a content strategy grounded in customer questions, proof, distribution, and measurable business outcomes. Trigger phrases: \\\"content marketing plan\\\", \\\"write founder-led content\\\", \\\"build an editorial calendar\\\", \\\"create SEO content strategy\\\". Do NOT use for paid-ad buying or brand voice systems.",
+      "category": "Go-to-market",
+      "roles": [
+        "founder",
+        "growth",
+        "designer"
+      ],
+      "stage": [
+        "any"
+      ],
+      "inputs": "ICP, customer questions, positioning, proof assets, distribution channels, and conversion goal.",
+      "outputs": "Content pillars, editorial calendar, brief templates, source requirements, and measurement plan.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "customer-discovery",
+      "description": "Designs and synthesizes non-leading customer interviews to reveal recent behavior, costly workarounds, and unmet needs. Trigger phrases: \\\"talk to users\\\", \\\"customer discovery\\\", \\\"write interview questions\\\", \\\"analyze interview notes\\\", \\\"validate this problem\\\". Do NOT use for writing launch copy or designing a production roadmap.",
+      "category": "Product & research",
+      "roles": [
+        "founder",
+        "partner",
+        "designer",
+        "growth"
+      ],
+      "stage": [
+        "idea",
+        "pre-pmf"
+      ],
+      "inputs": "Target segment, problem hypothesis, known workarounds, recruitment constraints, and interview notes or transcripts if available.",
+      "outputs": "Recruiting plan, neutral interview script, evidence-coded notes, patterns, contradictions, and next learning question.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "learning decision",
+        "target segment and recruitment criteria",
+        "interview script",
+        "evidence ledger",
+        "patterns and counterexamples",
+        "what remains unknown",
+        "next experiment",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "customer-onboarding",
+      "description": "Designs customer onboarding that reaches first value quickly and exposes adoption blockers. Trigger phrases: \\\"improve onboarding\\\", \\\"activation flow\\\", \\\"first value\\\", \\\"new customer setup\\\". Do NOT use for general usability testing or market segmentation.",
+      "category": "Customer & support",
+      "roles": [
+        "designer",
+        "growth",
+        "founder",
+        "engineer"
+      ],
+      "stage": [
+        "post-pmf",
+        "scale"
+      ],
+      "inputs": "Customer segments, product workflow, activation data, onboarding channels, and constraints.",
+      "outputs": "Onboarding journey, first-value milestone, checklist, lifecycle messages, and measurement plan.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "customer-success",
+      "description": "Builds a customer-success operating model for adoption, renewals, expansion, and churn prevention. Trigger phrases: \\\"reduce churn\\\", \\\"customer success plan\\\", \\\"renewal risk\\\", \\\"customer health score\\\". Do NOT use for pre-launch user interviews or transactional support ticket handling.",
+      "category": "Customer & support",
+      "roles": [
+        "founder",
+        "growth",
+        "partner"
+      ],
+      "stage": [
+        "post-pmf",
+        "scale"
+      ],
+      "inputs": "Customer cohorts, contract terms, product usage, support history, outcomes, and renewal dates.",
+      "outputs": "Customer health model, success plans, risk reasons, renewal calendar, and intervention playbook.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "customer-support-operations",
+      "description": "Designs a support operation with intake, triage, escalation, service levels, knowledge reuse, and product feedback loops. Trigger phrases: \\\"support operations\\\", \\\"ticket triage\\\", \\\"support playbook\\\", \\\"reduce support backlog\\\". Do NOT use for long-term customer success planning or product analytics instrumentation.",
+      "category": "Customer & support",
+      "roles": [
+        "founder",
+        "growth",
+        "engineer"
+      ],
+      "stage": [
+        "any"
+      ],
+      "inputs": "Support channels, ticket examples, customer tiers, product workflows, staffing, and obligations.",
+      "outputs": "Triage taxonomy, escalation matrix, response policy, knowledge plan, and support metrics.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "demo-day",
+      "description": "Prepares a short, memorable company presentation and rehearses it against investor questions, timing, and demo failure modes. Trigger phrases: \\\"demo day pitch\\\", \\\"practice my startup pitch\\\", \\\"investor presentation rehearsal\\\", \\\"pitch Q&A\\\". Do NOT use as a substitute for a truthful pitch deck or financial diligence.",
+      "category": "Fundraising",
+      "roles": [
+        "founder",
+        "partner",
+        "growth",
+        "finance"
+      ],
+      "stage": [
+        "fundraise"
+      ],
+      "inputs": "Pitch narrative, time limit, current product/demo, evidence, founder presenters, and known objections.",
+      "outputs": "Timed script, demo storyboard, question bank, rehearsal rubric, and backup plan.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "audience and time limit",
+        "1-sentence company description",
+        "timed narrative",
+        "demo storyboard",
+        "evidence and claim check",
+        "likely q&a",
+        "rehearsal rubric: clarity / pace / specificity / memorability / evidence",
+        "backup plan",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "enterprise-sales",
+      "description": "Maps complex B2B buying committees, enterprise pilots, security review, procurement, and contract progression. Trigger phrases: \\\"sell to enterprise\\\", \\\"enterprise sales process\\\", \\\"procurement checklist\\\", \\\"design a paid pilot\\\". Do NOT use for self-serve SaaS sales or legal contract interpretation.",
+      "category": "Revenue & sales",
+      "roles": [
+        "founder",
+        "growth",
+        "partner",
+        "engineer"
+      ],
+      "stage": [
+        "post-pmf",
+        "scale"
+      ],
+      "inputs": "Enterprise target account, stakeholders, use case, proof, security posture, and commercial constraints.",
+      "outputs": "Stakeholder map, mutual action plan, pilot scorecard, risk register, and next-step plan.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "founder-led-sales",
+      "description": "Builds a founder-led sales motion from prospect selection through discovery, follow-up, commitment, and learning. Trigger phrases: \\\"sell to our first customers\\\", \\\"founder-led sales\\\", \\\"prepare for customer calls\\\", \\\"close our first deals\\\". Do NOT use for mass outbound sequence writing or enterprise procurement plans.",
+      "category": "Revenue & sales",
+      "roles": [
+        "founder",
+        "growth",
+        "partner"
+      ],
+      "stage": [
+        "pre-pmf",
+        "post-pmf"
+      ],
+      "inputs": "ICP, offer, customer evidence, sales context, pricing hypothesis, and available capacity.",
+      "outputs": "Sales call plan, discovery questions, pipeline stages, follow-up, objections, and learning log.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "fundraising",
+      "description": "Prepares a disciplined fundraising plan, investor pipeline, milestones, and evidence-backed responses without promising outcomes. Trigger phrases: \\\"prepare for fundraising\\\", \\\"raise a seed round\\\", \\\"investor pipeline\\\", \\\"fundraising strategy\\\". Do NOT use for legal securities advice or fabricated investor outreach.",
+      "category": "Finance & fundraising",
+      "roles": [
+        "founder",
+        "partner",
+        "finance"
+      ],
+      "stage": [
+        "fundraise"
+      ],
+      "inputs": "Stage, financing objective, actual cash/runway, milestones, pitch deck, investor profile, and existing investor conversations.",
+      "outputs": "Fundraising thesis, target range rationale, investor pipeline schema, meeting plan, diligence checklist, and follow-up cadence.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "why raise now",
+        "milestone and use of funds",
+        "runway and financing scenarios",
+        "readiness evidence",
+        "investor profile",
+        "diligence gaps",
+        "meeting cadence",
+        "legal / financial review items",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "growth-experiments",
+      "description": "Diagnoses a startup growth bottleneck and designs measurable, falsifiable experiments across acquisition, activation, retention, referral, and revenue. Trigger phrases: \\\"growth experiment\\\", \\\"increase activation\\\", \\\"improve retention\\\", \\\"find a growth channel\\\". Do NOT use before defining the target customer or to manufacture vanity metrics.",
+      "category": "Go-to-market",
+      "roles": [
+        "founder",
+        "growth",
+        "finance"
+      ],
+      "stage": [
+        "pre-pmf",
+        "post-pmf"
+      ],
+      "inputs": "Stage, funnel/cohort data, target segment, current bottleneck, available channels, and experiment constraints.",
+      "outputs": "Bottleneck diagnosis, experiment cards, measurement plan, guardrails, and next decision.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "growth objective and stage",
+        "funnel definitions and baseline",
+        "bottleneck and evidence",
+        "experiment card",
+        "result and uncertainty",
+        "decision: ship / iterate / stop",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "hiring",
+      "description": "Defines a startup hiring need, outcomes, scorecard, structured interview plan, and decision process for an early-stage role. Trigger phrases: \\\"write a startup job description\\\", \\\"should we hire\\\", \\\"interview scorecard\\\", \\\"first engineering hire\\\". Do NOT use for discriminatory screening or automated employment decisions.",
+      "category": "People & culture",
+      "roles": [
+        "founder",
+        "partner"
+      ],
+      "stage": [
+        "any"
+      ],
+      "inputs": "Current bottleneck, role outcome, expected work, team stage, compensation constraints, and job-related requirements.",
+      "outputs": "Hiring rationale, role scorecard, job description, interview loop, reference-check questions, and onboarding outcomes.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "hiring thesis",
+        "role mission",
+        "30 / 60 / 90-day outcomes",
+        "must-have requirements",
+        "job description",
+        "interview loop",
+        "reference questions",
+        "decision owner and timeline",
+        "onboarding plan",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "idea-teardown",
+      "description": "Stress-tests a startup idea against a specific customer, urgent problem, existing workaround, founder insight, and cheap falsification test. Trigger phrases: \\\"tear down this idea\\\", \\\"is this a good startup\\\", \\\"evaluate my startup idea\\\", \\\"find the riskiest assumption\\\". Do NOT use for customer interview synthesis or investor-deck drafting.",
+      "category": "Strategy & research",
+      "roles": [
+        "founder",
+        "partner",
+        "growth"
+      ],
+      "stage": [
+        "idea"
+      ],
+      "inputs": "A problem/solution description, target customer, observed evidence, founder context, and constraints.",
+      "outputs": "A scored idea brief, evidence ledger, riskiest assumption, and next validation experiment.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "idea brief",
+        "assessment",
+        "riskiest assumption",
+        "recommendation",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "incident-response",
+      "description": "Coordinates a calm, evidence-preserving response to security, reliability, privacy, or customer-impact incidents. Trigger phrases: \\\"incident response\\\", \\\"we have an outage\\\", \\\"data breach response\\\", \\\"production incident\\\". Do NOT use for routine bug triage or legal notification decisions.",
+      "category": "Trust & risk",
+      "roles": [
+        "engineer",
+        "founder",
+        "partner"
+      ],
+      "stage": [
+        "any"
+      ],
+      "inputs": "Incident symptoms, timeline, systems, customer impact, responders, and known containment options.",
+      "outputs": "Incident timeline, severity assessment, containment plan, communication draft, and post-incident actions.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "investor-pipeline",
+      "description": "Organizes investor targeting, relationship status, meeting follow-up, and a disciplined fundraising process. Trigger phrases: \\\"investor pipeline\\\", \\\"raise from investors\\\", \\\"fundraising CRM\\\", \\\"track investor meetings\\\". Do NOT use for investor updates after a round or legal term negotiation.",
+      "category": "Finance & fundraising",
+      "roles": [
+        "founder",
+        "partner",
+        "finance"
+      ],
+      "stage": [
+        "fundraise"
+      ],
+      "inputs": "Fundraise thesis, target raise, investor criteria, introductions, milestones, and current conversations.",
+      "outputs": "Investor qualification rubric, pipeline stages, outreach plan, diligence tracker, and weekly review.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "investor-update",
+      "description": "Creates concise, candid investor updates with verified metrics, wins, misses, runway, risks, and specific asks. Trigger phrases: \\\"write an investor update\\\", \\\"monthly startup update\\\", \\\"investor email\\\", \\\"share runway and progress\\\". Do NOT use to obscure bad news or present unaudited projections as actuals.",
+      "category": "Finance & fundraising",
+      "roles": [
+        "founder",
+        "finance"
+      ],
+      "stage": [
+        "fundraise",
+        "scale"
+      ],
+      "inputs": "Reporting period, metric sources, progress, misses, runway, upcoming milestones, risks, and specific asks.",
+      "outputs": "A send-ready update draft, metric/source table, and unresolved fact-check list.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "subject: [company] — [reporting period]",
+        "headline",
+        "metrics",
+        "wins",
+        "misses and learning",
+        "runway and finance",
+        "next milestone",
+        "risks",
+        "specific asks",
+        "fact-check before sending",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "launch-planning",
+      "description": "Plans a focused product launch to a defined audience with a working value path, proof, distribution, and learning loop. Trigger phrases: \\\"plan my startup launch\\\", \\\"launch checklist\\\", \\\"launch on Product Hunt\\\", \\\"prepare a public beta\\\". Do NOT use for paid growth optimization or investor fundraising strategy.",
+      "category": "Go-to-market",
+      "roles": [
+        "founder",
+        "designer",
+        "growth",
+        "engineer"
+      ],
+      "stage": [
+        "pre-pmf",
+        "post-pmf"
+      ],
+      "inputs": "Product state, target segment, launch goal, proof/assets, channels, support capacity, and known limitations.",
+      "outputs": "Launch brief, audience/channel plan, launch assets checklist, support plan, metrics, and rollback criteria.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "launch objective",
+        "audience and value promise",
+        "readiness gate",
+        "primary channel and owner",
+        "assets and message",
+        "preview cohort feedback",
+        "support and incident plan",
+        "metrics: visits → qualified interest → activation → repeat use → revenue",
+        "pause / rollback criteria",
+        "post-launch learning review",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "market-segmentation",
+      "description": "Builds an evidence-led customer segmentation and initial ideal-customer profile, including reachable beachheads and disqualifiers. Trigger phrases: \\\"define my ICP\\\", \\\"segment this market\\\", \\\"choose a beachhead\\\", \\\"who should we sell to\\\". Do NOT use for competitor teardown or outbound copy.",
+      "category": "Strategy & research",
+      "roles": [
+        "founder",
+        "partner",
+        "growth"
+      ],
+      "stage": [
+        "idea",
+        "pre-pmf"
+      ],
+      "inputs": "Customer and market context, observed buyer roles, use cases, constraints, and evidence.",
+      "outputs": "Segment map, ICP scorecard, beachhead recommendation, exclusions, and validation plan.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "metrics-default-alive",
+      "description": "Builds a transparent startup KPI view and a scenario-based default-alive/runway analysis from explicit assumptions. Trigger phrases: \\\"default alive\\\", \\\"default dead\\\", \\\"calculate runway\\\", \\\"startup metrics review\\\", \\\"SaaS unit economics\\\". Do NOT use for audited accounting, tax filings, or investment advice.",
+      "category": "Finance & analytics",
+      "roles": [
+        "founder",
+        "growth",
+        "finance"
+      ],
+      "stage": [
+        "any"
+      ],
+      "inputs": "Cash balance, monthly revenue, gross margin, monthly operating expenses, net burn, growth history, collections, and forecast assumptions.",
+      "outputs": "Metric definitions, runway calculation, break-even scenario, sensitivities, and missing-data warnings.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "reporting date and sources",
+        "kpi definitions",
+        "cash and runway",
+        "break-even scenario",
+        "sensitivities",
+        "missing data and risks",
+        "decision implications",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "mvp-scoping",
+      "description": "Defines the smallest end-to-end product that can deliver real value and test a riskiest assumption. Trigger phrases: \\\"scope an MVP\\\", \\\"what should I build first\\\", \\\"cut the roadmap\\\", \\\"define the first version\\\". Do NOT use for a broad idea brainstorm or fundraising narrative.",
+      "category": "Product & research",
+      "roles": [
+        "founder",
+        "engineer",
+        "designer"
+      ],
+      "stage": [
+        "idea",
+        "pre-pmf"
+      ],
+      "inputs": "Target customer, job to be done, evidence of pain, proposed solution, constraints, and the assumption to test.",
+      "outputs": "MVP promise, one core journey, in-scope/out-of-scope list, acceptance criteria, instrumentation, and launch gate.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "mvp promise",
+        "target user and use situation",
+        "core journey",
+        "in scope",
+        "manual workaround",
+        "out of scope",
+        "acceptance criteria",
+        "events and metrics",
+        "risks / privacy / reliability",
+        "launch gate and learning review",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "office-hours",
+      "description": "Runs a rigorous founder-partner review that clarifies the company, customer evidence, bottleneck, progress, and next action. Trigger phrases: \\\"office hours\\\", \\\"act like a YC partner\\\", \\\"challenge my startup\\\", \\\"what should I focus on this week\\\". Do NOT use for a full application draft or raw user-interview coding.",
+      "category": "Strategy & leadership",
+      "roles": [
+        "founder",
+        "partner"
+      ],
+      "stage": [
+        "any"
+      ],
+      "inputs": "Current company description, stage, customer segment, shipped product, usage/traction evidence, current bottleneck, and founder question.",
+      "outputs": "A concise diagnosis, partner questions, evidence gaps, priority decision, and one-week action plan.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "company in one sentence",
+        "stage and evidence",
+        "current bottleneck",
+        "partner diagnosis",
+        "questions the founders must answer",
+        "one-week priority",
+        "stop doing",
+        "decision trigger",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "partnerships",
+      "description": "Evaluates and structures partnerships around distribution, product access, or customer value with explicit economics and exit conditions. Trigger phrases: \\\"partnership strategy\\\", \\\"channel partnership\\\", \\\"strategic partnership\\\", \\\"evaluate a partner deal\\\". Do NOT use for ordinary outbound or investor sourcing.",
+      "category": "Go-to-market",
+      "roles": [
+        "founder",
+        "growth",
+        "partner"
+      ],
+      "stage": [
+        "any"
+      ],
+      "inputs": "Company goals, partner candidate, shared customer, proposed exchange, economics, and dependencies.",
+      "outputs": "Partner scorecard, mutual value proposition, pilot plan, economics, and exit criteria.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "performance-and-feedback",
+      "description": "Structures fair, specific performance conversations and continuous feedback around role outcomes and observable behavior. Trigger phrases: \\\"performance review\\\", \\\"give employee feedback\\\", \\\"performance improvement plan\\\", \\\"manager 1:1\\\". Do NOT use for candidate interviews or compensation benchmarking.",
+      "category": "People & culture",
+      "roles": [
+        "founder",
+        "partner"
+      ],
+      "stage": [
+        "any"
+      ],
+      "inputs": "Role expectations, examples of work, agreed goals, employee context, and prior feedback.",
+      "outputs": "Evidence-based review, strengths, gaps, development plan, and follow-up checkpoints.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "pitch-deck",
+      "description": "Builds a concise, evidence-grounded seed deck narrative around customer, problem, product, traction, insight, business model, market, team, and use of funds. Trigger phrases: \\\"make a pitch deck\\\", \\\"seed deck outline\\\", \\\"investor presentation\\\", \\\"pitch narrative\\\". Do NOT use for YC application answers or financial due diligence.",
+      "category": "Fundraising",
+      "roles": [
+        "founder",
+        "partner",
+        "designer",
+        "finance"
+      ],
+      "stage": [
+        "fundraise"
+      ],
+      "inputs": "Company one-liner, customer/problem evidence, product/demo, traction, business model, market method, team, ask, and funding milestones.",
+      "outputs": "Slide-by-slide narrative, proof checklist, claim audit, and speaker notes.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "deck narrative",
+        "claim audit",
+        "speaker notes and demo backup",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "positioning-and-messaging",
+      "description": "Turns a product’s strongest customer outcome into clear positioning, differentiated messaging, and proof-backed copy. Trigger phrases: \\\"position my product\\\", \\\"write our messaging\\\", \\\"what is our value proposition\\\", \\\"differentiate our startup\\\". Do NOT use for brand identity systems or full landing-page QA.",
+      "category": "Go-to-market",
+      "roles": [
+        "founder",
+        "designer",
+        "growth"
+      ],
+      "stage": [
+        "any"
+      ],
+      "inputs": "Target segment, customer problem, product capability, competitor alternatives, and proof points.",
+      "outputs": "Positioning statement, message hierarchy, proof ledger, objection responses, and copy variants.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "privacy-data-governance",
+      "description": "Maps personal-data collection, purpose, access, retention, sharing, and deletion needs into a practical privacy governance plan. Trigger phrases: \\\"privacy review\\\", \\\"data governance\\\", \\\"personal data inventory\\\", \\\"retention policy\\\". Do NOT use for legal conclusions or a formal regulatory audit.",
+      "category": "Trust & risk",
+      "roles": [
+        "founder",
+        "engineer",
+        "partner"
+      ],
+      "stage": [
+        "any"
+      ],
+      "inputs": "Data inventory, product flows, jurisdictions, user roles, vendors, and retention practices.",
+      "outputs": "Data map, purpose register, minimization actions, retention schedule, and counsel questions.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "process-sop-design",
+      "description": "Turns repeated operational work into clear standard operating procedures with owners, controls, and exception paths. Trigger phrases: \\\"write an SOP\\\", \\\"document this process\\\", \\\"standard operating procedure\\\", \\\"operational workflow\\\". Do NOT use for product roadmap prioritization or employee performance reviews.",
+      "category": "Operations & leadership",
+      "roles": [
+        "founder",
+        "partner",
+        "engineer"
+      ],
+      "stage": [
+        "any"
+      ],
+      "inputs": "Process description, participants, tools, inputs, outputs, exceptions, and service expectations.",
+      "outputs": "Process map, SOP, responsibility matrix, quality checks, and revision cadence.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "product-analytics",
+      "description": "Designs a lean product measurement plan with event definitions, activation, retention cohorts, and decision-useful dashboards. Trigger phrases: \\\"instrument our product\\\", \\\"define analytics events\\\", \\\"build a metrics plan\\\", \\\"why are users dropping off\\\". Do NOT use for cash runway forecasting or market research interviews.",
+      "category": "Product & research",
+      "roles": [
+        "founder",
+        "engineer",
+        "growth",
+        "finance"
+      ],
+      "stage": [
+        "any"
+      ],
+      "inputs": "Product journey, user roles, business model, key decisions, and current instrumentation.",
+      "outputs": "Event taxonomy, metric definitions, funnel and cohort plan, QA checklist, and dashboard brief.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "product-market-fit",
+      "description": "Evaluates whether a product is becoming indispensable to a defined customer segment using retention, repeated behavior, pull, and qualitative evidence. Trigger phrases: \\\"do we have product market fit\\\", \\\"PMF signals\\\", \\\"retention analysis\\\", \\\"users love the product\\\". Do NOT use to declare PMF from signups, press, or one enthusiastic testimonial.",
+      "category": "Product & research",
+      "roles": [
+        "founder",
+        "partner",
+        "growth"
+      ],
+      "stage": [
+        "pre-pmf",
+        "post-pmf"
+      ],
+      "inputs": "Customer segment, cohort retention, frequency of use, churn, expansion, revenue, support/usage evidence, and customer quotes with permission.",
+      "outputs": "PMF evidence map, segment-level signal assessment, contradictory evidence, and next retention test.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "segment and job",
+        "value event definition",
+        "cohort / retention evidence",
+        "pull signals",
+        "counter-signals and churn evidence",
+        "segment comparison",
+        "assessment: strong / mixed / weak / unknown",
+        "next retention experiment",
+        "scale / deepen / investigate decision",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "product-roadmap",
+      "description": "Builds an evidence-based product roadmap that prioritizes customer outcomes, dependencies, and learning over feature volume. Trigger phrases: \\\"prioritize our roadmap\\\", \\\"what should we build next\\\", \\\"product backlog review\\\", \\\"roadmap planning\\\". Do NOT use for MVP scoping of a brand-new idea or sprint task breakdown.",
+      "category": "Product & research",
+      "roles": [
+        "founder",
+        "engineer",
+        "designer",
+        "partner"
+      ],
+      "stage": [
+        "any"
+      ],
+      "inputs": "Product strategy, customer feedback, usage data, constraints, backlog, and technical dependencies.",
+      "outputs": "Outcome-based roadmap, prioritization rationale, sequencing, trade-offs, and decision log.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "risk-register",
+      "description": "Creates a practical business risk register with likelihood, impact, owner, mitigations, triggers, and review cadence. Trigger phrases: \\\"risk register\\\", \\\"business risks\\\", \\\"what could go wrong\\\", \\\"risk assessment\\\". Do NOT use for a technical security penetration test or incident response execution.",
+      "category": "Operations & leadership",
+      "roles": [
+        "founder",
+        "partner",
+        "engineer",
+        "finance"
+      ],
+      "stage": [
+        "any"
+      ],
+      "inputs": "Business goals, systems, dependencies, obligations, incident history, and stakeholder concerns.",
+      "outputs": "Ranked risk register, trigger indicators, mitigations, owners, and review plan.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "security-review",
+      "description": "Performs a practical security design review of assets, trust boundaries, threats, controls, and evidence gaps. Trigger phrases: \\\"security review\\\", \\\"threat model\\\", \\\"secure our product\\\", \\\"security readiness\\\". Do NOT use for a penetration test or certification attestation.",
+      "category": "Trust & risk",
+      "roles": [
+        "engineer",
+        "founder",
+        "partner"
+      ],
+      "stage": [
+        "any"
+      ],
+      "inputs": "System architecture, data flows, assets, user roles, trust boundaries, and existing controls.",
+      "outputs": "Threat model, prioritized control gaps, remediation plan, and verification evidence.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "team-onboarding",
+      "description": "Creates a role-specific onboarding journey that gets a new teammate productive while clarifying context, relationships, and expectations. Trigger phrases: \\\"employee onboarding\\\", \\\"new hire plan\\\", \\\"first 30 days\\\", \\\"onboard a teammate\\\". Do NOT use for candidate sourcing or termination planning.",
+      "category": "People & culture",
+      "roles": [
+        "founder",
+        "partner"
+      ],
+      "stage": [
+        "any"
+      ],
+      "inputs": "Role outcomes, team map, tools, access needs, manager expectations, and company context.",
+      "outputs": "Pre-start checklist, first-week plan, 30/60/90 outcomes, buddy map, and feedback checkpoints.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "usability-testing",
+      "description": "Plans and synthesizes usability tests that expose task friction without leading participants. Trigger phrases: \\\"run usability tests\\\", \\\"test this prototype\\\", \\\"find UX friction\\\", \\\"review onboarding usability\\\". Do NOT use for visual brand critique or customer discovery about market demand.",
+      "category": "Product & research",
+      "roles": [
+        "designer",
+        "founder",
+        "engineer"
+      ],
+      "stage": [
+        "any"
+      ],
+      "inputs": "Prototype or product, target users, tasks, known hypotheses, and accessibility constraints.",
+      "outputs": "Test plan, neutral tasks, observation log, severity-ranked findings, and retest criteria.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "vendor-and-procurement",
+      "description": "Evaluates vendors and procurement decisions using business fit, total cost, security, operational risk, and exit options. Trigger phrases: \\\"evaluate a vendor\\\", \\\"procurement checklist\\\", \\\"choose software suppliers\\\", \\\"vendor due diligence\\\". Do NOT use for employee hiring or contract legal interpretation.",
+      "category": "Operations & leadership",
+      "roles": [
+        "founder",
+        "finance",
+        "engineer",
+        "partner"
+      ],
+      "stage": [
+        "any"
+      ],
+      "inputs": "Business need, vendor options, pricing proposals, data access, integrations, and service requirements.",
+      "outputs": "Vendor scorecard, total-cost model, due-diligence questions, recommendation, and exit plan.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "weekly-founder-review",
+      "description": "Runs a weekly operating retrospective that connects goals, shipped work, customer evidence, metrics, decisions, and next-week priorities. Trigger phrases: \\\"weekly startup review\\\", \\\"founder retro\\\", \\\"what did we learn this week\\\", \\\"plan next week\\\". Do NOT use as a substitute for a financial close or a formal performance review.",
+      "category": "Operations & leadership",
+      "roles": [
+        "founder",
+        "partner",
+        "finance"
+      ],
+      "stage": [
+        "any"
+      ],
+      "inputs": "Weekly goals, shipped work, customer conversations, metrics, incidents, team load, and unresolved decisions.",
+      "outputs": "Weekly scorecard, learning summary, decision log, stop-doing list, and next-week commitments.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "week and goals",
+        "shipped to customers",
+        "customer learning",
+        "metrics and incidents",
+        "surprises and mistakes",
+        "bottleneck",
+        "stop / continue / start",
+        "next-week commitments",
+        "decision log",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    },
+    {
+      "name": "yc-application",
+      "description": "Drafts and audits truthful accelerator application answers using concise company facts, founder background, product status, customer evidence, and learning. Trigger phrases: \\\"YC application\\\", \\\"write my accelerator application\\\", \\\"YC founder answers\\\", \\\"prepare for YC interview\\\". Do NOT use to invent credentials, traction, or a false YC affiliation.",
+      "category": "Fundraising",
+      "roles": [
+        "founder",
+        "partner"
+      ],
+      "stage": [
+        "fundraise"
+      ],
+      "inputs": "Actual application questions, company one-liner, product/demo status, founders, customer evidence, traction, market, and material constraints.",
+      "outputs": "Question-by-question draft, evidence ledger, ambiguity flags, and interview follow-up preparation.",
+      "sections": [
+        "when to use",
+        "step-by-step process",
+        "forcing questions",
+        "output template",
+        "application answer",
+        "consistency audit",
+        "demo readiness",
+        "interview questions",
+        "founder approval checklist",
+        "failure modes",
+        "worked example",
+        "operating rules"
+      ]
+    }
+  ]
+}

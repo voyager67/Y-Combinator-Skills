@@ -1,0 +1,13 @@
+repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.14.0
+    hooks:
+      - id: ruff
+      - id: ruff-format
+  - repo: local
+    hooks:
+      - id: skill-lint
+        name: validate Agent Skills
+        entry: python scripts/lint_skills.py
+        language: system
+        pass_filenames: false
