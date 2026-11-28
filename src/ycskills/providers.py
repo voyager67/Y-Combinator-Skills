@@ -76,7 +76,7 @@ class OpenAIProvider(HTTPProvider):
         key = api_key or os.getenv("OPENAI_API_KEY")
         if not key:
             raise ProviderError("OPENAI_API_KEY is required for the OpenAI provider.")
-        super().__init__("openai", model or os.getenv("YC_SKILLS_OPENAI_MODEL", "gpt-6.2-sol"), key, timeout, "https://api.openai.com/v1")
+        super().__init__("openai", model or os.getenv("YC_SKILLS_OPENAI_MODEL") or "gpt-6.2-sol", key, timeout, "https://api.openai.com/v1")
 
     def generate(self, request: LLMRequest) -> LLMResponse:
         content: list[dict[str, Any]] = [{"type": "input_text", "text": request.user_prompt}]
@@ -169,7 +169,7 @@ class AnthropicProvider(HTTPProvider):
         key = api_key or os.getenv("ANTHROPIC_API_KEY")
         if not key:
             raise ProviderError("ANTHROPIC_API_KEY is required for the Anthropic provider.")
-        super().__init__("anthropic", model or os.getenv("YC_SKILLS_ANTHROPIC_MODEL", "claude-sonnet-5-5"), key, timeout, "https://api.anthropic.com/v1")
+        super().__init__("anthropic", model or os.getenv("YC_SKILLS_ANTHROPIC_MODEL") or "claude-sonnet-5-5", key, timeout, "https://api.anthropic.com/v1")
 
     def generate(self, request: LLMRequest) -> LLMResponse:
         blocks: list[dict[str, Any]] = [{"type": "text", "text": request.user_prompt}]
@@ -215,7 +215,7 @@ class GoogleProvider(HTTPProvider):
         if not key:
             raise ProviderError("GOOGLE_API_KEY or GEMINI_API_KEY is required for Gemini.")
         self.google_key = key
-        super().__init__("google", model or os.getenv("YC_SKILLS_GOOGLE_MODEL", "gemini-3.8-flash"), key, timeout, "https://generativelanguage.googleapis.com/v1beta")
+        super().__init__("google", model or os.getenv("YC_SKILLS_GOOGLE_MODEL") or "gemini-3.8-flash", key, timeout, "https://generativelanguage.googleapis.com/v1beta")
 
     def generate(self, request: LLMRequest) -> LLMResponse:
         parts: list[dict[str, Any]] = [{"text": request.user_prompt}]
@@ -258,8 +258,8 @@ class OllamaProvider(HTTPProvider):
     supported_modalities = frozenset({Modality.TEXT, Modality.IMAGE})
 
     def __init__(self, model: str | None = None, base_url: str | None = None, timeout: int = 180):
-        endpoint = (base_url or os.getenv("YC_SKILLS_OLLAMA_URL", "http://localhost:11434")).rstrip("/")
-        super().__init__("ollama", model or os.getenv("YC_SKILLS_OLLAMA_MODEL", "gemma4"), None, timeout, endpoint)
+        endpoint = (base_url or os.getenv("YC_SKILLS_OLLAMA_URL") or "http://localhost:11434").rstrip("/")
+        super().__init__("ollama", model or os.getenv("YC_SKILLS_OLLAMA_MODEL") or "gemma4", None, timeout, endpoint)
 
     def generate(self, request: LLMRequest) -> LLMResponse:
         image_parts = [part.data_b64 for part in request.parts if part.modality is Modality.IMAGE and part.data_b64]
